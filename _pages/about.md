@@ -23,7 +23,6 @@ I have a number of preliminary ideas in the areas of GUI agents and agent safety
 
 
 # 🔥 News
-- *2026.09*: I finished work on machine unlearning and submitted it to ICLR (under review).
 - *2026.07*: Our work on LLM personality, on which I am a co-first author, was posted as a preprint on arXiv.
 - *2026.06*: &nbsp;🎉🎉 I was awarded the title of Outstanding Graduate of Wuhan University.
 - *2026.04*: &nbsp;🎉🎉 One paper I contributed to has been accepted by ACL.
@@ -39,6 +38,9 @@ I have a number of preliminary ideas in the areas of GUI agents and agent safety
 # 📝 Publications 
 
 ## 🥇 First & Co-first Author Papers (First / Co-first Author)
+**See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning**  
+**Run Liu**, Jiaxin Guo, Zhongwang Lun, Haosen Dong, Xuyi Yang, Chenxu Zhang, KaiKai Wang, Chen Yao, Xiaobin Hu. **Under review, 2026**.
+
 [Your LLM, Your Style: Behavioral Mode Axes for LLM Behavioral Control](https://arxiv.org/abs/2608.10703)  
 Haoze Liu, **Run Liu**, Haiying Xu, Jiahui Han, Siyuan Fang, Siyu Yan, Huiqi Deng, Guanchu Wang, Na Zou. **arXiv preprint, 2026**.
 
